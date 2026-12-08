@@ -2,8 +2,7 @@ import { ExternalLink, MapPin } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/avenueData';
 
 export function MapSection() {
-  const embedUrl =
-    'https://maps.google.com/maps?q=5MFR%2BVX%20Burewala%2C%20Pakistan&t=&z=16&ie=UTF8&iwloc=&output=embed';
+  const embedUrl = BUSINESS_INFO.mapsEmbedUrl;
 
   return (
     <div className="flex h-full flex-col overflow-hidden rounded-3xl border-2 border-[#FFCC27] bg-[#056D7C] shadow-2xl">

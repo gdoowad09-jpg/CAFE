@@ -80,8 +80,9 @@ export const BUSINESS_INFO = {
   socialHandle: '@avenuecafepk',
   priceRange: 'Rs. 1,000 – 2,000 per person',
   whatsappBase: 'https://wa.me/923005549599',
-  mapsDirectionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=5MFR%2BVX%2C+Burewala%2C+Pakistan',
+  mapsDirectionsUrl: 'https://maps.app.goo.gl/GrULDkrbskx3Duj98',
+  mapsEmbedUrl:
+    'https://maps.google.com/maps?q=30.1747442,72.6924182&hl=en&z=18&output=embed',
   logoPath: '/assets/aistudio/image_a5a035ec.png',
 };
 
