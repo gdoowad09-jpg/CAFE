@@ -1,0 +1,6 @@
+{
+  "name": "Avenue Cafe",
+  "description": "Visit Avenue Cafe in Burewala, Pakistan. Explore our burgers, injected broast, pizza deals, sandwiches, wraps, pasta, sides, and beverages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
